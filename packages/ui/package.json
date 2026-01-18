@@ -11,12 +11,16 @@
   "license": "ISC",
   "dependencies": {
     "@react-spring/web": "^9.7.3",
+    "@react-three/drei": "^9.94.1",
+    "@react-three/fiber": "^8.15.14",
     "antd": "^5.12.1",
     "antd-style": "^3.6.1",
     "konva": "^9.3.3",
     "react": "^18.2.0",
+    "react-dom": "^18.2.0",
     "react-konva": "^18.2.10",
-    "react-slick": "^0.29.0"
+    "react-slick": "^0.29.0",
+    "three": "^0.160.0"
   },
   "devDependencies": {
     "@types/react": "^18.2.45",
